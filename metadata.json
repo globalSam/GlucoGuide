@@ -1,0 +1,6 @@
+{
+  "name": "GlucoGuide",
+  "description": "Comprehensive diabetes assistant to track glucose, meals, medications, wearable integration (Omnipod, CGM) and get smart insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
